@@ -1,0 +1,28 @@
+# Build output
+/build/
+build/
+cmake-build-*/
+compile_commands.json
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Internal audit and working notes (not part of the published repository)
+/audit/
+/CHARACTER_BLUEPRINT.md
+/apps/playroom/README.md
+
+# Local tool state
+/.agents/
+/.aws/
+/.codex/
